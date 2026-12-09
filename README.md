@@ -21,6 +21,12 @@
 
 ---
 
+<p align="center">
+  <img src="assets/claude.svg" title="Claude" alt="Claude" height="48"/>
+  <img src="assets/cursor.svg" title="Cursor" alt="Cursor" height="48"/>
+  <img src="assets/antigravity.svg" title="Google Antigravity" alt="Google Antigravity" height="48"/>
+</p>
+
 ### 🧠 Languages
 
 <p align="center">
@@ -77,10 +83,8 @@
   <img src="https://skillicons.dev/icons?i=vscode" title="VS Code" alt="VS Code" height="48"/>
   <img src="https://skillicons.dev/icons?i=pycharm" title="PyCharm" alt="PyCharm" height="48"/>
   <img src="https://skillicons.dev/icons?i=npm" title="npm" alt="npm" height="48"/>
-  <img src="https://skillicons.dev/icons?i=postman" title="Postman" alt="Postman" height="48"/>
   <img src="assets/linear.svg" title="Linear" alt="Linear" height="48"/>
   <img src="https://skillicons.dev/icons?i=notion" title="Notion" alt="Notion" height="48"/>
-  <img src="https://skillicons.dev/icons?i=md" title="Markdown" alt="Markdown" height="48"/>
 </p>
 
 <br/>
