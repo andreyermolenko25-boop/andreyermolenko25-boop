@@ -32,8 +32,6 @@
   <img src="https://skillicons.dev/icons?i=py" title="Python" alt="Python" height="48"/>
   <img src="https://skillicons.dev/icons?i=ts" title="TypeScript" alt="TypeScript" height="48"/>
   <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" height="48"/>
-  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" height="48"/>
-  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" height="48"/>
   <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" height="48"/>
   <img src="https://skillicons.dev/icons?i=bash" title="Bash" alt="Bash" height="48"/>
   <img src="https://skillicons.dev/icons?i=linux" title="Linux" alt="Linux" height="48"/>
