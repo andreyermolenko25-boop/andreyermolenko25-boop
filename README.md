@@ -50,7 +50,6 @@
 ### 🗄️ Databases & cloud
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=redis" title="Redis" alt="Redis" height="48"/>
   <img src="https://skillicons.dev/icons?i=sqlite" title="SQLite" alt="SQLite" height="48"/>
   <img src="https://skillicons.dev/icons?i=cloudflare" title="Cloudflare" alt="Cloudflare" height="48"/>
   <img src="https://skillicons.dev/icons?i=aws" title="AWS" alt="AWS" height="48"/>
