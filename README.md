@@ -67,6 +67,7 @@
   <img src="https://skillicons.dev/icons?i=githubactions" title="GitHub Actions" alt="GitHub Actions" height="48"/>
   <img src="https://skillicons.dev/icons?i=vscode" title="VS Code" alt="VS Code" height="48"/>
   <img src="https://skillicons.dev/icons?i=pycharm" title="PyCharm" alt="PyCharm" height="48"/>
+  <img src="assets/datagrip.svg" title="DataGrip" alt="DataGrip" height="48"/>
   <img src="assets/linear.svg" title="Linear" alt="Linear" height="48"/>
   <img src="https://skillicons.dev/icons?i=notion" title="Notion" alt="Notion" height="48"/>
 </p>
