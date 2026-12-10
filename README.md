@@ -36,9 +36,7 @@
   <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" height="48"/>
   <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" height="48"/>
   <img src="https://skillicons.dev/icons?i=bash" title="Bash" alt="Bash" height="48"/>
-  <img src="https://skillicons.dev/icons?i=powershell" title="PowerShell" alt="PowerShell" height="48"/>
   <img src="https://skillicons.dev/icons?i=linux" title="Linux" alt="Linux" height="48"/>
-  <img src="https://skillicons.dev/icons?i=ubuntu" title="Ubuntu" alt="Ubuntu" height="48"/>
 </p>
 
 ### ⚛️ Frameworks & libraries
