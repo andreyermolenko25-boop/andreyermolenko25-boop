@@ -21,9 +21,9 @@
 ---
 
 <p align="center">
-  <img src="assets/claude.svg" title="Claude" alt="Claude" height="48"/>
-  <img src="assets/cursor.svg" title="Cursor" alt="Cursor" height="48"/>
-  <img src="assets/antigravity.svg" title="Google Antigravity" alt="Google Antigravity" height="48"/>
+  <img src="assets/claude-logo.svg" title="Claude" alt="Claude" height="48"/>
+  <img src="assets/cursor-logo.svg" title="Cursor" alt="Cursor" height="48"/>
+  <img src="assets/antigravity-logo.svg" title="Google Antigravity" alt="Google Antigravity" height="48"/>
 </p>
 
 ### 🧠 Languages
